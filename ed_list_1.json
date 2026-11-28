@@ -50,8 +50,8 @@
     "compras": { "PAGAMENTOS": 380.00 },
     "wifi":    { "PAGAMENTOS": 80.00 },
     "gas":     { "PAGAMENTOS": 128.00 },
-    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 1, "DATA": "28/08/2026" },
-    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 1, "DATA": "28/08/2026" }
+    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 1, "DATA": "28/06/2026" },
+    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 1, "DATA": "28/06/2026" }
   },
   "JULHO": {
     "agua":    { "PAGAMENTOS": 36.14 },
@@ -59,8 +59,8 @@
     "compras": { "PAGAMENTOS": 430.31 },
     "wifi":    { "PAGAMENTOS": 80.00 },
     "gas":     { "PAGAMENTOS": 128.00 },
-    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 2, "DATA": "28/08/2026" },
-    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 2, "DATA": "28/08/2026" }
+    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 2, "DATA": "28/07/2026" },
+    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 2, "DATA": "28/07/2026" }
   },
   "AGOSTO": {
     "agua":    { "PAGAMENTOS": 35.13 },
