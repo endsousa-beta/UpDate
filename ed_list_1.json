@@ -50,8 +50,8 @@
     "compras": { "PAGAMENTOS": 380.00 },
     "wifi":    { "PAGAMENTOS": 80.00 },
     "gas":     { "PAGAMENTOS": 128.00 },
-    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 1, "DATA": null },
-    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 1, "DATA": null }
+    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 1, "DATA": "28/08/2026" },
+    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 1, "DATA": "28/08/2026" }
   },
   "JULHO": {
     "agua":    { "PAGAMENTOS": 36.14 },
@@ -59,8 +59,8 @@
     "compras": { "PAGAMENTOS": 430.31 },
     "wifi":    { "PAGAMENTOS": 80.00 },
     "gas":     { "PAGAMENTOS": 128.00 },
-    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 2, "DATA": null },
-    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 2, "DATA": null }
+    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 2, "DATA": "28/08/2026" },
+    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 2, "DATA": "28/08/2026" }
   },
   "AGOSTO": {
     "agua":    { "PAGAMENTOS": 35.13 },
@@ -68,8 +68,8 @@
     "compras": { "PAGAMENTOS": 260.00 },
     "wifi":    { "PAGAMENTOS": 80.00 },
     "gas":     { "PAGAMENTOS": 128.00 },
-    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 3, "DATA": null },
-    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 3, "DATA": null }
+    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 3, "DATA": "28/08/2026" },
+    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 3, "DATA": "28/08/2026" }
   },
   "SETEMBRO": {
     "agua":    { "PAGAMENTOS": 35.20 },
@@ -77,8 +77,8 @@
     "compras": { "PAGAMENTOS": 0.00 },
     "wifi":    { "PAGAMENTOS": 80.00 },
     "gas":     { "PAGAMENTOS": 0.00 },
-    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 4, "DATA": null },
-    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 4, "DATA": null }
+    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 4, "DATA": "28/09/2026" },
+    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 4, "DATA": "28/09/2026" }
   },
   "OUTUBRO": {
     "agua":    { "PAGAMENTOS": 34.39 },
@@ -86,8 +86,8 @@
     "compras": { "PAGAMENTOS": 200.00 },
     "wifi":    { "PAGAMENTOS": 80.00 },
     "gas":     { "PAGAMENTOS": 128.00 },
-    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 5, "DATA": null },
-    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 5, "DATA": null }
+    "POCO X6": { "PAGAMENTOS": 50.00, "PARCELAS": 5, "DATA": "28/10/2026" },
+    "REDMI 11":{ "PAGAMENTOS": 140.00, "PARCELAS": 5, "DATA": "28/10/2026" }
   },
   "NOVEMBRO": {
     "agua":    { "PAGAMENTOS": 35.17 },
