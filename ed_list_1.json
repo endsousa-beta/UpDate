@@ -103,7 +103,7 @@
     "luz":     { "PAGAMENTOS": 92.05 },
     "compras": { "PAGAMENTOS": 380.00 },
     "wifi":    { "PAGAMENTOS": 80.00 },
-    "gas":     { "PAGAMENTOS": 0.00 },
+    "gas":     { "PAGAMENTOS": 128.00 },
     "POCO X6": { "PAGAMENTOS": 0.00, "PARCELAS": null, "DATA": null },
     "REDMI 11":{ "PAGAMENTOS": 00.00, "PARCELAS": null, "DATA": null }
   }
