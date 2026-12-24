@@ -99,12 +99,12 @@
     "REDMI 11": { "VALOR": 140.00, "PARCELAS": 6 }
   },
   "DEZEMBRO": {
-    "agua":    { "VALOR": 35.16, "CHEGOU": null, "PAGOU": null },
+    "agua":    { "VALOR": 35.16, "CHEGOU": "24/12", "PAGOU": "24/12" },
     "luz":     { "VALOR": 92.05, "CHEGOU": "06/12", "PAGOU": "19/12" },
-    "compras": { "VALOR": 380.00, "CHEGOU": null, "PAGOU": null },
+    "compras": { "VALOR": 380.00, "CHEGOU": "24/12", "PAGOU": "24/12" },
     "wifi":    { "VALOR": 80.00, "CHEGOU": "15/12", "PAGOU": "20/12" },
-    "gas":     { "VALOR": 128.00, "CHEGOU": null, "PAGOU": null },
-    "POCO X6": { "VALOR": 0.00, "PARCELAS": null },
+    "gas":     { "VALOR": 128.00, "CHEGOU": "24/12", "PAGOU": "24/12" },
+    "POCO X6": { "VALOR": 50.00, "PARCELAS": 7 },
     "REDMI 11": { "VALOR": 0.00, "PARCELAS": null }
   }
 }
